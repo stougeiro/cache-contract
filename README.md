@@ -9,7 +9,7 @@ A minimal cache contract that defines only the essential operations for any temp
 ## ✨ Features
 
 - **Minimal and predictable API**  
-  A single `CacheInterface` defining the core operations: `has`, `get`, `set`, `delete` e `clear`.
+  A single `CacheInterface` defining the core operations: `has`, `get`, `set`, `delete` and `clear`.
 
 - **Plug-and-play design**  
   Any cache implementation can be swapped without changing application logic.
